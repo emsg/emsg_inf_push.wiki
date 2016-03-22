@@ -51,6 +51,7 @@ import uuid
 from thrift import Thrift
 from thrift.protocol import TBinaryProtocol
 from thrift.transport import TSocket, TTransport
+# 需要先下载 emsg_inf_push 模块到类路径
 from emsg_inf_push import emsg_inf_push
 
 host = 'push.lcemsg.com'
